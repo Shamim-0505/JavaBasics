@@ -8,7 +8,7 @@ public class binomialCoeff {
         return fact;
     }
 
-    public static int binomialCoeff(int n, int r) {
+    public static int binCoeff(int n, int r) {
         int n_fact = factorial(n);
         int r_fact = factorial(r);
         int nmr_fact = factorial(n-r);
@@ -24,7 +24,7 @@ public class binomialCoeff {
             System.out.print("Enter r: ");
             int r = sc.nextInt();
 
-            System.out.println("The binomial coeff of the given number is : " +(binomialCoeff(n, r)));
+            System.out.println("The binomial coeff of the given number is : " +(binCoeff(n, r)));
 
 
         }
