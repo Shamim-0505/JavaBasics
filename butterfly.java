@@ -1,6 +1,6 @@
 import java.util.*;
 public class butterfly {
-    public static void butterfly(int n) {
+    public static void butterflyPattern(int n) {
         for(int i=1;i<=n;i++) {
             for(int j=1;j<=i;j++) {
                 System.out.print("*");
@@ -34,7 +34,7 @@ public class butterfly {
             System.out.print("Enter n: ");
             int n = sc.nextInt();
 
-            butterfly(n);
+            butterflyPattern(n);
         }
     }
 }
